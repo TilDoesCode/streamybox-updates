@@ -1,9 +1,7 @@
-# Neu in Streamybox 1.6.2
+# Neu in Streamybox 1.7.0
 
-- Profile: Der Wechsel zu einem zweiten Profil scheitert nicht mehr, wenn YouTube (SmartTube) oder andere Apps getrennte Daten haben. Fehlermeldungen erklären verständlich, was passiert ist.
-- Streamarr pro Profil: eigener Login, Server und Einstellungen je Profil (Einstellungen › Profile › App-Daten pro Profil).
-- Favoriten pro Profil: Jedes Profil hat eigene Favoriten auf der Startseite, bearbeitbar unter Einstellungen › Darstellung › Favoriten, komplett mit der Fernbedienung.
-- Schneller und flüssiger: Die Startseite öffnet und erscheint nach dem Zurückkehren schneller, Menüs scrollen ruhiger, und im Hintergrund läuft deutlich weniger. Apps aus dem Store (z. B. Streamarr 0.20.1) sind gleich nach einem Update voll optimiert.
-- Streamarr 0.20.1 ist vorinstalliert bzw. kommt als Update.
+- Streamarr-Server auf der Box: Unter Einstellungen › Netzwerk › Streamarr-Server kannst du den Server starten und stoppen, automatisch starten lassen, den QR-Code fürs Handy anzeigen und die Zugangsdaten ansehen oder zurücksetzen. Ein Wächter hält ihn auch nach dem Schließen der App, im Standby und nach einem Neustart verfügbar.
+- Streamarr 0.21.0 ist vorinstalliert bzw. kommt als Update. In der App kannst du „Diesen Fernseher als Server verwenden“ einschalten. Integrierte WireGuard-VPN-Tunnel lassen sich je Indexer und Anbieter zuordnen und ersetzen Gluetun.
+- Änderung bei Profilen: Streamarr-Daten werden nicht mehr pro Profil getrennt. App und Server verwenden auf der Box einen gemeinsamen Datenbestand. Bisherige Streamarr-Daten anderer Profile bleiben gespeichert, können derzeit aber noch nicht ausgewählt oder wiederhergestellt werden.
 - Dieses Update kommt als Systemupdate über Einstellungen › System › Softwareupdate. Die Box startet dafür einmal in die Wiederherstellung neu; Apps, Profile und Einstellungen bleiben erhalten.
 - Bleibt der Bildschirm nach dem Neustart für das Systemupdate länger als 10 Minuten schwarz: Netzstecker 10 Sekunden ziehen und wieder einstecken – die Installation läuft danach weiter.

@@ -13,5 +13,7 @@ Published APKs include these permissive libraries; the source audit is recorded 
 - Guava, failureaccess and listenablefuture: Copyright Google and contributors, Apache-2.0. https://github.com/google/guava
 - kotlin-logging: Copyright Ohad Shai and contributors, Apache-2.0; its upstream licence is included.
 - SLF4J: Copyright QOS.ch and contributors, MIT; its upstream licence is included.
+- web-haptics 0.0.6 (phone remote web asset): Copyright (c) 2025 Lochie Axon, MIT; its upstream licence is included. https://github.com/lochie/web-haptics
+- Inter 4.001 (fonts in the design library, subset as the phone remote web font): Copyright The Inter Project Authors, SIL Open Font License 1.1; the licence text is included. https://github.com/rsms/inter
 
 The full Apache licence is in Apache-2.0.txt. The F-Droid client app is GPL, but is not contained in the Store APK; the libraries listed above have their own Apache licence. No third-party APKs, BSP code or native AirPlay libraries are published here.
