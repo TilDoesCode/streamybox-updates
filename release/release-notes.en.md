@@ -1,7 +1,7 @@
-# New in Streamybox 1.7.0
+# New in Streamybox 1.7.1
 
-- Streamarr server on the box: in Settings › Network › Streamarr server, start and stop the server, enable autostart, show a QR code for your phone, and view or reset the credentials. A watchdog keeps it available after closing the app, during standby and after a restart.
-- Streamarr 0.21.0 comes preinstalled or as an update. In the app, enable “Use this TV as a server”. Built-in WireGuard VPN tunnels can be assigned per indexer and provider, replacing Gluetun.
-- Profile behaviour change: Streamarr data is no longer separated per profile. The app and server share one data set on the box. Existing Streamarr data from other profiles stays stored, but cannot yet be selected or restored.
-- This update arrives as a system update through Settings › System › Software update. The box restarts into recovery once; apps, profiles and settings are kept.
-- If the screen stays black for more than 10 minutes after the restart for the system update, unplug the power for 10 seconds and plug it back in – the installation then continues.
+- Settings › Devices › Bluetooth remote lets you pair a remote, inspect received buttons and assign custom button actions. Assignments belong to the selected remote and can be reset.
+- G10BTS / BLE Remote hints explain pairing, waking after idle and gyro mouse mode. Pointer movement, left click and dragging use Android's native mouse input.
+- Home, Back and Power retain their system functions. Custom mappings only affect the selected remote; game controllers and the phone remote remain independent.
+- Buttons missing on macOS still need an Android test. The button test shows events that actually arrive; learning cannot create an event for a silent button. Voice support for this G10BTS variant is not confirmed.
+- This is a coordinated app update. These remote features require no full OS image or device partition changes.

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "device": "rk3576_rock_4d",
-  "version": "1.7.0",
-  "versionCode": 10036,
+  "version": "1.7.1",
+  "versionCode": 10037,
   "notes": {
-    "de": "# Neu in Streamybox 1.7.0\n\n- Streamarr-Server auf der Box: Unter Einstellungen › Netzwerk › Streamarr-Server kannst du den Server starten und stoppen, automatisch starten lassen, den QR-Code fürs Handy anzeigen und die Zugangsdaten ansehen oder zurücksetzen. Ein Wächter hält ihn auch nach dem Schließen der App, im Standby und nach einem Neustart verfügbar.\n- Streamarr 0.21.0 ist vorinstalliert bzw. kommt als Update. In der App kannst du „Diesen Fernseher als Server verwenden“ einschalten. Integrierte WireGuard-VPN-Tunnel lassen sich je Indexer und Anbieter zuordnen und ersetzen Gluetun.\n- Änderung bei Profilen: Streamarr-Daten werden nicht mehr pro Profil getrennt. App und Server verwenden auf der Box einen gemeinsamen Datenbestand. Bisherige Streamarr-Daten anderer Profile bleiben gespeichert, können derzeit aber noch nicht ausgewählt oder wiederhergestellt werden.\n- Dieses Update kommt als Systemupdate über Einstellungen › System › Softwareupdate. Die Box startet dafür einmal in die Wiederherstellung neu; Apps, Profile und Einstellungen bleiben erhalten.\n- Bleibt der Bildschirm nach dem Neustart für das Systemupdate länger als 10 Minuten schwarz: Netzstecker 10 Sekunden ziehen und wieder einstecken – die Installation läuft danach weiter.\n",
-    "en": "# New in Streamybox 1.7.0\n\n- Streamarr server on the box: in Settings › Network › Streamarr server, start and stop the server, enable autostart, show a QR code for your phone, and view or reset the credentials. A watchdog keeps it available after closing the app, during standby and after a restart.\n- Streamarr 0.21.0 comes preinstalled or as an update. In the app, enable “Use this TV as a server”. Built-in WireGuard VPN tunnels can be assigned per indexer and provider, replacing Gluetun.\n- Profile behaviour change: Streamarr data is no longer separated per profile. The app and server share one data set on the box. Existing Streamarr data from other profiles stays stored, but cannot yet be selected or restored.\n- This update arrives as a system update through Settings › System › Software update. The box restarts into recovery once; apps, profiles and settings are kept.\n- If the screen stays black for more than 10 minutes after the restart for the system update, unplug the power for 10 seconds and plug it back in – the installation then continues.\n"
+    "de": "# Neu in Streamybox 1.7.1\n\n- Unter Einstellungen › Geräte › Bluetooth-Fernbedienung kannst du eine Fernbedienung koppeln, empfangene Tasten ansehen und eigene Tastenaktionen zuweisen. Die Belegung wird für die ausgewählte Fernbedienung gespeichert und lässt sich zurücksetzen.\n- Hinweise für die G10BTS / BLE Remote erklären das Koppeln, das Aufwecken nach einer Pause und den Gyro-Mausmodus. Mausbewegung, Linksklick und Ziehen laufen über Androids native Maussteuerung.\n- Home, Zurück und Power behalten ihre Systemfunktionen. Die neue Belegung gilt nur für die gewählte Fernbedienung; Controller und die Handy-Fernbedienung bleiben unabhängig davon.\n- Die am Mac fehlenden Tasten müssen auf Android getestet werden. Der Tastentest zeigt, welche Ereignisse tatsächlich ankommen; eine Taste ohne Android-Ereignis kann nicht durch Anlernen ergänzt werden. Sprachunterstützung ist für diese G10BTS-Variante nicht bestätigt.\n- Dies ist ein gemeinsames App-Update. Ein vollständiges System-Image oder eine Änderung der Gerätepartitionen ist für diese Fernbedienungsfunktionen nicht nötig.\n",
+    "en": "# New in Streamybox 1.7.1\n\n- Settings › Devices › Bluetooth remote lets you pair a remote, inspect received buttons and assign custom button actions. Assignments belong to the selected remote and can be reset.\n- G10BTS / BLE Remote hints explain pairing, waking after idle and gyro mouse mode. Pointer movement, left click and dragging use Android's native mouse input.\n- Home, Back and Power retain their system functions. Custom mappings only affect the selected remote; game controllers and the phone remote remain independent.\n- Buttons missing on macOS still need an Android test. The button test shows events that actually arrive; learning cannot create an event for a silent button. Voice support for this G10BTS variant is not confirmed.\n- This is a coordinated app update. These remote features require no full OS image or device partition changes.\n"
   },
   "apps": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "package": "dev.streamybox.settings",
-      "size": 4293013
+      "size": 4328113
     },
     {
       "package": "dev.streamybox.keyboard",
@@ -26,31 +26,15 @@
     },
     {
       "package": "dev.streamybox.remote",
-      "size": 3820464
+      "size": 3823680
     },
     {
       "package": "dev.streamybox.store",
-      "size": 11316655
+      "size": 11316659
     },
     {
       "package": "dev.streamybox.diag",
       "size": 17727365
     }
-  ],
-  "os": {
-    "schemaVersion": 1,
-    "device": "rk3576_rock_4d",
-    "version": "1.7.0",
-    "versionCode": 10036,
-    "minVersionCode": 10015,
-    "installable": true,
-    "notes": {
-      "de": "# Neu in Streamybox 1.7.0\n\n- Streamarr-Server auf der Box: Unter Einstellungen › Netzwerk › Streamarr-Server kannst du den Server starten und stoppen, automatisch starten lassen, den QR-Code fürs Handy anzeigen und die Zugangsdaten ansehen oder zurücksetzen. Ein Wächter hält ihn auch nach dem Schließen der App, im Standby und nach einem Neustart verfügbar.\n- Streamarr 0.21.0 ist vorinstalliert bzw. kommt als Update. In der App kannst du „Diesen Fernseher als Server verwenden“ einschalten. Integrierte WireGuard-VPN-Tunnel lassen sich je Indexer und Anbieter zuordnen und ersetzen Gluetun.\n- Änderung bei Profilen: Streamarr-Daten werden nicht mehr pro Profil getrennt. App und Server verwenden auf der Box einen gemeinsamen Datenbestand. Bisherige Streamarr-Daten anderer Profile bleiben gespeichert, können derzeit aber noch nicht ausgewählt oder wiederhergestellt werden.\n- Dieses Update kommt als Systemupdate über Einstellungen › System › Softwareupdate. Die Box startet dafür einmal in die Wiederherstellung neu; Apps, Profile und Einstellungen bleiben erhalten.\n- Bleibt der Bildschirm nach dem Neustart für das Systemupdate länger als 10 Minuten schwarz: Netzstecker 10 Sekunden ziehen und wieder einstecken – die Installation läuft danach weiter.\n",
-      "en": "# New in Streamybox 1.7.0\n\n- Streamarr server on the box: in Settings › Network › Streamarr server, start and stop the server, enable autostart, show a QR code for your phone, and view or reset the credentials. A watchdog keeps it available after closing the app, during standby and after a restart.\n- Streamarr 0.21.0 comes preinstalled or as an update. In the app, enable “Use this TV as a server”. Built-in WireGuard VPN tunnels can be assigned per indexer and provider, replacing Gluetun.\n- Profile behaviour change: Streamarr data is no longer separated per profile. The app and server share one data set on the box. Existing Streamarr data from other profiles stays stored, but cannot yet be selected or restored.\n- This update arrives as a system update through Settings › System › Software update. The box restarts into recovery once; apps, profiles and settings are kept.\n- If the screen stays black for more than 10 minutes after the restart for the system update, unplug the power for 10 seconds and plug it back in – the installation then continues.\n"
-    },
-    "signingCertificateSha256": "2dfe159bd685d04627baa487c47091d6b7f96e4ef5bf8b1371ba7a07003712ba",
-    "url": "https://github.com/tildoescode/streamybox-updates/releases/download/os-1.7.0/streamybox-os-1.7.0-rock4d-ota.zip",
-    "size": 1235329297,
-    "sha256": "68eb5259d754e43031fa1756af3e7cd85adbc9d9a554a2eafe163d369db7bef1"
-  }
+  ]
 }
