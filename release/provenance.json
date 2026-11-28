@@ -1,6 +1,6 @@
 {
-  "commit": "89ad71d7a79360b96ccf3e7280847888bc12e341",
-  "versionCode": 10037,
+  "commit": "d27b4ca35ce48b07c80ea6cbcab0b8004c1f3485",
+  "versionCode": 10039,
   "packages": [
     "dev.streamybox.launcher.debug",
     "dev.streamybox.settings",
