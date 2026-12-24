@@ -1,9 +1,9 @@
-# Neu in Streamybox 1.7.5
+# Neu in Streamybox 1.7.6
 
-Profile
-- Streamarr trennt jetzt alles Persönliche nach Streamybox-Profil: Konten und Anmeldungen, Wiedergabefortschritt, Downloads, letzte Suchen, Sprache und Leistungsmodus. Wechselst du das Profil, lädt Streamarr neu und zeigt den Stand dieses Profils. Der eingebaute Streamarr-Server läuft dabei weiter.
-- Beim ersten Start nach dem Update übernimmt das gerade aktive Profil die bisherigen Streamarr-Daten. Andere Profile starten mit einer frischen Streamarr-Anmeldung.
-- Dafür ist Streamarr 0.23.0 enthalten. Es bringt außerdem schneller ladende Versionen, einen roten „Zu alt“-Hinweis bei Releases jenseits der Aufbewahrung deines Providers, aufgeräumte Einstellungen und eine Fehleranzeige, die immer auf den Bildschirm passt.
+Ton
+- Du kannst jetzt für jeden Audio-Ausgang einstellen, wie stark ein Druck auf Plus oder Minus die Lautstärke ändert: Einstellungen › Ton › „Lautstärke pro Tastendruck“. Für Fernseher und AV-Receiver über HDMI sind 1 bis 10 Schritte möglich, für Kopfhörer und andere Ausgänge 1 bis 5.
+- Bei fein abgestuften AV-Receivern wirkt ein Tastendruck mit „5 Schritte“ wie fünf einzelne. Gedrückt halten regelt danach schrittweise weiter.
+- Die Einstellung gilt auch für die Handy-Fernbedienung und wenn die Fernbedienung ein anderes HDMI-Gerät steuert. Ohne Änderung bleibt alles wie bisher.
 
 System
 - Dieses Update kommt als Systemupdate über Einstellungen › System › Softwareupdate. Die Box startet einmal in die Wiederherstellung; Apps, Profile und Einstellungen bleiben erhalten.

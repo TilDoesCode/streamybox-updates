@@ -1,9 +1,9 @@
-# New in Streamybox 1.7.5
+# New in Streamybox 1.7.6
 
-Profiles
-- Streamarr now keeps everything personal per Streamybox profile: accounts and sign-ins, watch progress, downloads, recent searches, language and performance mode. When you switch profiles, Streamarr reloads and shows that profile's state. The built-in Streamarr server keeps running.
-- On the first start after the update, the profile that is active takes over the existing Streamarr data. Other profiles start with a fresh Streamarr sign-in.
-- This update includes Streamarr 0.23.0 for that. It also brings faster version lists, a red "Beyond retention" hint on releases older than your provider's retention, tidier settings and an error screen that always fits on the screen.
+Sound
+- You can now choose for each audio output how far one press on plus or minus moves the volume: Settings › Sound › "Volume per button press". TVs and AV receivers on HDMI offer 1 to 10 steps, headphones and other outputs 1 to 5.
+- On AV receivers with very fine steps, one press set to "5 steps" acts like five single presses. Keep holding to continue step by step.
+- The setting also applies to the phone remote and while the remote controls another HDMI device. If you change nothing, everything works as before.
 
 System
 - This update arrives as a system update through Settings › System › Software update. The box restarts into recovery once; apps, profiles and settings are kept.

@@ -1,56 +1,56 @@
 {
   "schemaVersion": 1,
   "device": "rk3576_rock_4d",
-  "version": "1.7.5",
-  "versionCode": 10041,
+  "version": "1.7.6",
+  "versionCode": 10042,
   "notes": {
-    "de": "# Neu in Streamybox 1.7.5\n\nProfile\n- Streamarr trennt jetzt alles Persönliche nach Streamybox-Profil: Konten und Anmeldungen, Wiedergabefortschritt, Downloads, letzte Suchen, Sprache und Leistungsmodus. Wechselst du das Profil, lädt Streamarr neu und zeigt den Stand dieses Profils. Der eingebaute Streamarr-Server läuft dabei weiter.\n- Beim ersten Start nach dem Update übernimmt das gerade aktive Profil die bisherigen Streamarr-Daten. Andere Profile starten mit einer frischen Streamarr-Anmeldung.\n- Dafür ist Streamarr 0.23.0 enthalten. Es bringt außerdem schneller ladende Versionen, einen roten „Zu alt“-Hinweis bei Releases jenseits der Aufbewahrung deines Providers, aufgeräumte Einstellungen und eine Fehleranzeige, die immer auf den Bildschirm passt.\n\nSystem\n- Dieses Update kommt als Systemupdate über Einstellungen › System › Softwareupdate. Die Box startet einmal in die Wiederherstellung; Apps, Profile und Einstellungen bleiben erhalten.\n- Bleibt der Bildschirm nach dem Neustart für das Systemupdate länger als 10 Minuten schwarz, ziehe den Netzstecker für 10 Sekunden und stecke ihn wieder ein – die Installation läuft dann weiter.\n",
-    "en": "# New in Streamybox 1.7.5\n\nProfiles\n- Streamarr now keeps everything personal per Streamybox profile: accounts and sign-ins, watch progress, downloads, recent searches, language and performance mode. When you switch profiles, Streamarr reloads and shows that profile's state. The built-in Streamarr server keeps running.\n- On the first start after the update, the profile that is active takes over the existing Streamarr data. Other profiles start with a fresh Streamarr sign-in.\n- This update includes Streamarr 0.23.0 for that. It also brings faster version lists, a red \"Beyond retention\" hint on releases older than your provider's retention, tidier settings and an error screen that always fits on the screen.\n\nSystem\n- This update arrives as a system update through Settings › System › Software update. The box restarts into recovery once; apps, profiles and settings are kept.\n- If the screen stays black for more than 10 minutes after the restart for the system update, unplug the power for 10 seconds and plug it back in – the installation then continues.\n"
+    "de": "# Neu in Streamybox 1.7.6\n\nTon\n- Du kannst jetzt für jeden Audio-Ausgang einstellen, wie stark ein Druck auf Plus oder Minus die Lautstärke ändert: Einstellungen › Ton › „Lautstärke pro Tastendruck“. Für Fernseher und AV-Receiver über HDMI sind 1 bis 10 Schritte möglich, für Kopfhörer und andere Ausgänge 1 bis 5.\n- Bei fein abgestuften AV-Receivern wirkt ein Tastendruck mit „5 Schritte“ wie fünf einzelne. Gedrückt halten regelt danach schrittweise weiter.\n- Die Einstellung gilt auch für die Handy-Fernbedienung und wenn die Fernbedienung ein anderes HDMI-Gerät steuert. Ohne Änderung bleibt alles wie bisher.\n\nSystem\n- Dieses Update kommt als Systemupdate über Einstellungen › System › Softwareupdate. Die Box startet einmal in die Wiederherstellung; Apps, Profile und Einstellungen bleiben erhalten.\n- Bleibt der Bildschirm nach dem Neustart für das Systemupdate länger als 10 Minuten schwarz, ziehe den Netzstecker für 10 Sekunden und stecke ihn wieder ein – die Installation läuft dann weiter.\n",
+    "en": "# New in Streamybox 1.7.6\n\nSound\n- You can now choose for each audio output how far one press on plus or minus moves the volume: Settings › Sound › \"Volume per button press\". TVs and AV receivers on HDMI offer 1 to 10 steps, headphones and other outputs 1 to 5.\n- On AV receivers with very fine steps, one press set to \"5 steps\" acts like five single presses. Keep holding to continue step by step.\n- The setting also applies to the phone remote and while the remote controls another HDMI device. If you change nothing, everything works as before.\n\nSystem\n- This update arrives as a system update through Settings › System › Software update. The box restarts into recovery once; apps, profiles and settings are kept.\n- If the screen stays black for more than 10 minutes after the restart for the system update, unplug the power for 10 seconds and plug it back in – the installation then continues.\n"
   },
   "apps": [
     {
       "package": "dev.streamybox.launcher.debug",
-      "size": 2971112
+      "size": 2975184
     },
     {
       "package": "dev.streamybox.settings",
-      "size": 5067353
+      "size": 5082273
     },
     {
       "package": "dev.streamybox.keyboard",
-      "size": 2757433
+      "size": 2761509
     },
     {
       "package": "dev.streamybox.profiles",
-      "size": 2857105
+      "size": 2861133
     },
     {
       "package": "dev.streamybox.remote",
-      "size": 4191389
+      "size": 4191385
     },
     {
       "package": "dev.streamybox.store",
-      "size": 11380667
+      "size": 11384631
     },
     {
       "package": "dev.streamybox.diag",
-      "size": 17792437
+      "size": 17796453
     }
   ],
   "os": {
     "schemaVersion": 1,
     "device": "rk3576_rock_4d",
-    "version": "1.7.5",
-    "versionCode": 10041,
+    "version": "1.7.6",
+    "versionCode": 10042,
     "minVersionCode": 10015,
     "installable": true,
     "notes": {
-      "de": "# Neu in Streamybox 1.7.5\n\nProfile\n- Streamarr trennt jetzt alles Persönliche nach Streamybox-Profil: Konten und Anmeldungen, Wiedergabefortschritt, Downloads, letzte Suchen, Sprache und Leistungsmodus. Wechselst du das Profil, lädt Streamarr neu und zeigt den Stand dieses Profils. Der eingebaute Streamarr-Server läuft dabei weiter.\n- Beim ersten Start nach dem Update übernimmt das gerade aktive Profil die bisherigen Streamarr-Daten. Andere Profile starten mit einer frischen Streamarr-Anmeldung.\n- Dafür ist Streamarr 0.23.0 enthalten. Es bringt außerdem schneller ladende Versionen, einen roten „Zu alt“-Hinweis bei Releases jenseits der Aufbewahrung deines Providers, aufgeräumte Einstellungen und eine Fehleranzeige, die immer auf den Bildschirm passt.\n\nSystem\n- Dieses Update kommt als Systemupdate über Einstellungen › System › Softwareupdate. Die Box startet einmal in die Wiederherstellung; Apps, Profile und Einstellungen bleiben erhalten.\n- Bleibt der Bildschirm nach dem Neustart für das Systemupdate länger als 10 Minuten schwarz, ziehe den Netzstecker für 10 Sekunden und stecke ihn wieder ein – die Installation läuft dann weiter.\n",
-      "en": "# New in Streamybox 1.7.5\n\nProfiles\n- Streamarr now keeps everything personal per Streamybox profile: accounts and sign-ins, watch progress, downloads, recent searches, language and performance mode. When you switch profiles, Streamarr reloads and shows that profile's state. The built-in Streamarr server keeps running.\n- On the first start after the update, the profile that is active takes over the existing Streamarr data. Other profiles start with a fresh Streamarr sign-in.\n- This update includes Streamarr 0.23.0 for that. It also brings faster version lists, a red \"Beyond retention\" hint on releases older than your provider's retention, tidier settings and an error screen that always fits on the screen.\n\nSystem\n- This update arrives as a system update through Settings › System › Software update. The box restarts into recovery once; apps, profiles and settings are kept.\n- If the screen stays black for more than 10 minutes after the restart for the system update, unplug the power for 10 seconds and plug it back in – the installation then continues.\n"
+      "de": "# Neu in Streamybox 1.7.6\n\nTon\n- Du kannst jetzt für jeden Audio-Ausgang einstellen, wie stark ein Druck auf Plus oder Minus die Lautstärke ändert: Einstellungen › Ton › „Lautstärke pro Tastendruck“. Für Fernseher und AV-Receiver über HDMI sind 1 bis 10 Schritte möglich, für Kopfhörer und andere Ausgänge 1 bis 5.\n- Bei fein abgestuften AV-Receivern wirkt ein Tastendruck mit „5 Schritte“ wie fünf einzelne. Gedrückt halten regelt danach schrittweise weiter.\n- Die Einstellung gilt auch für die Handy-Fernbedienung und wenn die Fernbedienung ein anderes HDMI-Gerät steuert. Ohne Änderung bleibt alles wie bisher.\n\nSystem\n- Dieses Update kommt als Systemupdate über Einstellungen › System › Softwareupdate. Die Box startet einmal in die Wiederherstellung; Apps, Profile und Einstellungen bleiben erhalten.\n- Bleibt der Bildschirm nach dem Neustart für das Systemupdate länger als 10 Minuten schwarz, ziehe den Netzstecker für 10 Sekunden und stecke ihn wieder ein – die Installation läuft dann weiter.\n",
+      "en": "# New in Streamybox 1.7.6\n\nSound\n- You can now choose for each audio output how far one press on plus or minus moves the volume: Settings › Sound › \"Volume per button press\". TVs and AV receivers on HDMI offer 1 to 10 steps, headphones and other outputs 1 to 5.\n- On AV receivers with very fine steps, one press set to \"5 steps\" acts like five single presses. Keep holding to continue step by step.\n- The setting also applies to the phone remote and while the remote controls another HDMI device. If you change nothing, everything works as before.\n\nSystem\n- This update arrives as a system update through Settings › System › Software update. The box restarts into recovery once; apps, profiles and settings are kept.\n- If the screen stays black for more than 10 minutes after the restart for the system update, unplug the power for 10 seconds and plug it back in – the installation then continues.\n"
     },
     "signingCertificateSha256": "2dfe159bd685d04627baa487c47091d6b7f96e4ef5bf8b1371ba7a07003712ba",
-    "url": "https://github.com/tildoescode/streamybox-updates/releases/download/os-1.7.5/streamybox-os-1.7.5-rock4d-ota.zip",
-    "size": 1243427706,
-    "sha256": "83904484b6b9c7c3caed3d4c58288135179d9ce0380af068f6a1a1b5fd817586"
+    "url": "https://github.com/tildoescode/streamybox-updates/releases/download/os-1.7.6/streamybox-os-1.7.6-rock4d-ota.zip",
+    "size": 1243444351,
+    "sha256": "b4e231255c72a5747768bf6c1e8c5dfb912e961c26612089ff36f40d6eae5e4f"
   }
 }

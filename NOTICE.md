@@ -1,6 +1,6 @@
 # Published component licences
 
-Build commit: a02733bece9f8e52e7938481ddbbfa2e2295c662
+Build commit: 2dc4849ac91f1fc41102bce45138ac0f0843383f
 
 ## dev.streamybox.launcher.debug
 
@@ -8,9 +8,9 @@ GPL-3.0, Apache-2.0, OFL-1.1
 
 launcher/LICENSE and README: Arc/FLauncher provenance; Kotlin stdlib Apache-2.0; Inter font OFL-1.1; no native dependencies
 
-[Corresponding source for APK 10041](release/dev.streamybox.launcher.debug-a02733bece9f8e52e7938481ddbbfa2e2295c662.tar.gz)
+[Corresponding source for APK 10042](release/dev.streamybox.launcher.debug-2dc4849ac91f1fc41102bce45138ac0f0843383f.tar.gz)
 
-[Corresponding source for APK 10040](release/dev.streamybox.launcher.debug-9c2e31529d302f5fa27964c31a9f4e208ccd85cf.tar.gz)
+[Corresponding source for APK 10041](release/dev.streamybox.launcher.debug-a02733bece9f8e52e7938481ddbbfa2e2295c662.tar.gz)
 
 ## dev.streamybox.settings
 
@@ -54,13 +54,13 @@ GPL-3.0-or-later, GPL-2.0-or-later, LGPL-2.1-or-later, Apache-2.0, MIT, ISC, BSD
 
 device/rock4d/player/NOTICE.md and native-sources.json: mpv ad5877e (GPL-2.0+), FFmpeg 16efe69 --enable-gpl --enable-version3 (GPL-3.0+), libplacebo 275f7de (LGPL-2.1+) with 4 submodules, libass/dav1d/FreeType, 8 sha256-pinned release tarballs, 5 patches (incl. spdif muxer and IEC 61937 HBR), NDK r27.1; scripts/lib/source-archive.py ships them in third_party/ and rebuilds the APK byte-identical (dex, resources, every lib/*.so from the pinned libmpv AAR)
 
+[Corresponding source for APK 10042](release/dev.streamybox.player-2dc4849ac91f1fc41102bce45138ac0f0843383f.tar.gz)
+
 [Corresponding source for APK 10041](release/dev.streamybox.player-a02733bece9f8e52e7938481ddbbfa2e2295c662.tar.gz)
 
-[Corresponding source for APK 10040](release/dev.streamybox.player-9c2e31529d302f5fa27964c31a9f4e208ccd85cf.tar.gz)
+## Streamybox OS 1.7.6
 
-## Streamybox OS 1.7.5
-
-GPL/LGPL parts (AirPlay, FFmpeg, launcher, kernel modules, device tree) and upstream sources: [streamybox-os-1.7.5-source.tar.gz](https://github.com/tildoescode/streamybox-updates/releases/download/os-1.7.5/streamybox-os-1.7.5-source.tar.gz) (SHA-256 90b279f5c4fcdf60c1e759153a6a901f7ea864b6033aa181205cfb98e403ce74)
+GPL/LGPL parts (AirPlay, FFmpeg, launcher, kernel modules, device tree) and upstream sources: [streamybox-os-1.7.6-source.tar.gz](https://github.com/tildoescode/streamybox-updates/releases/download/os-1.7.6/streamybox-os-1.7.6-source.tar.gz) (SHA-256 59d6916a4f5936fc168afa7ececa23c6f2d64e773563118fe648b33ea7ece9cc)
 
 Streamybox original code: copyright Streamybox contributors, all rights reserved (no open-source licence granted). Third-party notices and licence texts are in licences/.
 
