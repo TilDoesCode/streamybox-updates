@@ -1,9 +1,11 @@
-# Neu in Streamybox 1.7.6
+# Neu in Streamybox 1.7.7
 
-Ton
-- Du kannst jetzt für jeden Audio-Ausgang einstellen, wie stark ein Druck auf Plus oder Minus die Lautstärke ändert: Einstellungen › Ton › „Lautstärke pro Tastendruck“. Für Fernseher und AV-Receiver über HDMI sind 1 bis 10 Schritte möglich, für Kopfhörer und andere Ausgänge 1 bis 5.
-- Bei fein abgestuften AV-Receivern wirkt ein Tastendruck mit „5 Schritte“ wie fünf einzelne. Gedrückt halten regelt danach schrittweise weiter.
-- Die Einstellung gilt auch für die Handy-Fernbedienung und wenn die Fernbedienung ein anderes HDMI-Gerät steuert. Ohne Änderung bleibt alles wie bisher.
+Startseite
+- Drückst du HOME, während die Profilauswahl offen ist, bleibt die Auswahl jetzt stehen. Bisher hielt die Box die Startseite dann für abgestürzt, beendete sie nach 4 Sekunden und zeigte die Rettungsseite, auch wenn du schon in einer anderen App warst.
+- Reagiert die Startseite oder die Profilauswahl wirklich nicht mehr, kommt die Rettungsseite weiterhin.
+
+Handy-Fernbedienung
+- Die Fernbedienung braucht viel weniger Rechenleistung, wenn viele Geräte im Heimnetz einander suchen. Die Adresse streamybox.local bleibt gleich.
 
 System
 - Dieses Update kommt als Systemupdate über Einstellungen › System › Softwareupdate. Die Box startet einmal in die Wiederherstellung; Apps, Profile und Einstellungen bleiben erhalten.

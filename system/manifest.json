@@ -7,18 +7,18 @@
     {
       "schemaVersion": 1,
       "device": "rk3576_rock_4d",
-      "version": "1.7.6",
-      "versionCode": 10042,
+      "version": "1.7.7",
+      "versionCode": 10043,
       "minVersionCode": 10015,
       "installable": true,
       "notes": {
-        "de": "# Neu in Streamybox 1.7.6\n\nTon\n- Du kannst jetzt für jeden Audio-Ausgang einstellen, wie stark ein Druck auf Plus oder Minus die Lautstärke ändert: Einstellungen › Ton › „Lautstärke pro Tastendruck“. Für Fernseher und AV-Receiver über HDMI sind 1 bis 10 Schritte möglich, für Kopfhörer und andere Ausgänge 1 bis 5.\n- Bei fein abgestuften AV-Receivern wirkt ein Tastendruck mit „5 Schritte“ wie fünf einzelne. Gedrückt halten regelt danach schrittweise weiter.\n- Die Einstellung gilt auch für die Handy-Fernbedienung und wenn die Fernbedienung ein anderes HDMI-Gerät steuert. Ohne Änderung bleibt alles wie bisher.\n\nSystem\n- Dieses Update kommt als Systemupdate über Einstellungen › System › Softwareupdate. Die Box startet einmal in die Wiederherstellung; Apps, Profile und Einstellungen bleiben erhalten.\n- Bleibt der Bildschirm nach dem Neustart für das Systemupdate länger als 10 Minuten schwarz, ziehe den Netzstecker für 10 Sekunden und stecke ihn wieder ein – die Installation läuft dann weiter.\n",
-        "en": "# New in Streamybox 1.7.6\n\nSound\n- You can now choose for each audio output how far one press on plus or minus moves the volume: Settings › Sound › \"Volume per button press\". TVs and AV receivers on HDMI offer 1 to 10 steps, headphones and other outputs 1 to 5.\n- On AV receivers with very fine steps, one press set to \"5 steps\" acts like five single presses. Keep holding to continue step by step.\n- The setting also applies to the phone remote and while the remote controls another HDMI device. If you change nothing, everything works as before.\n\nSystem\n- This update arrives as a system update through Settings › System › Software update. The box restarts into recovery once; apps, profiles and settings are kept.\n- If the screen stays black for more than 10 minutes after the restart for the system update, unplug the power for 10 seconds and plug it back in – the installation then continues.\n"
+        "de": "# Neu in Streamybox 1.7.7\n\nStartseite\n- Drückst du HOME, während die Profilauswahl offen ist, bleibt die Auswahl jetzt stehen. Bisher hielt die Box die Startseite dann für abgestürzt, beendete sie nach 4 Sekunden und zeigte die Rettungsseite, auch wenn du schon in einer anderen App warst.\n- Reagiert die Startseite oder die Profilauswahl wirklich nicht mehr, kommt die Rettungsseite weiterhin.\n\nHandy-Fernbedienung\n- Die Fernbedienung braucht viel weniger Rechenleistung, wenn viele Geräte im Heimnetz einander suchen. Die Adresse streamybox.local bleibt gleich.\n\nSystem\n- Dieses Update kommt als Systemupdate über Einstellungen › System › Softwareupdate. Die Box startet einmal in die Wiederherstellung; Apps, Profile und Einstellungen bleiben erhalten.\n- Bleibt der Bildschirm nach dem Neustart für das Systemupdate länger als 10 Minuten schwarz, ziehe den Netzstecker für 10 Sekunden und stecke ihn wieder ein – die Installation läuft dann weiter.\n",
+        "en": "# New in Streamybox 1.7.7\n\nHome screen\n- If you press HOME while the profile picker is open, the picker now stays. Until now the box took the home screen for crashed, closed it after 4 seconds and showed the recovery screen, even if you were already in another app.\n- If the home screen or the picker really stops responding, the recovery screen still appears.\n\nPhone remote\n- The remote needs far less processing power when many devices on the home network look for each other. The address streamybox.local stays the same.\n\nSystem\n- This update arrives as a system update through Settings › System › Software update. The box restarts into recovery once; apps, profiles and settings are kept.\n- If the screen stays black for more than 10 minutes after the restart for the system update, unplug the power for 10 seconds and plug it back in – the installation then continues.\n"
       },
       "signingCertificateSha256": "2dfe159bd685d04627baa487c47091d6b7f96e4ef5bf8b1371ba7a07003712ba",
-      "url": "https://github.com/tildoescode/streamybox-updates/releases/download/os-1.7.6/streamybox-os-1.7.6-rock4d-ota.zip",
-      "size": 1243444351,
-      "sha256": "b4e231255c72a5747768bf6c1e8c5dfb912e961c26612089ff36f40d6eae5e4f"
+      "url": "https://github.com/tildoescode/streamybox-updates/releases/download/os-1.7.7/streamybox-os-1.7.7-rock4d-ota.zip",
+      "size": 1243364067,
+      "sha256": "015573588ad1953daa919f7bf67563e74ded93eb12c49b329ace2f2d60bd7ddd"
     }
   ]
 }

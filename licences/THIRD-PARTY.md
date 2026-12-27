@@ -5,7 +5,6 @@ Published APKs include these permissive libraries; the source audit is recorded 
 - Kotlin stdlib/reflection, kotlinx serialization/coroutines: Copyright JetBrains and contributors, Apache-2.0.
 - AndroidX annotation, collection, core, lifecycle, media, Media3: Copyright The Android Open Source Project, Apache-2.0.
 - ZXing: Copyright ZXing authors, Apache-2.0. https://github.com/zxing/zxing
-- JmDNS: Copyright JmDNS contributors, Apache-2.0. https://github.com/jmdns/jmdns
 - F-Droid index and download libraries: Copyright F-Droid contributors, Apache-2.0. https://gitlab.com/fdroid/fdroidclient/-/tree/master/libs
 - Android apksig: Copyright The Android Open Source Project, Apache-2.0.
 - Ktor: Copyright JetBrains and contributors, Apache-2.0.

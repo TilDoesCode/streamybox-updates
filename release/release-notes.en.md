@@ -1,9 +1,11 @@
-# New in Streamybox 1.7.6
+# New in Streamybox 1.7.7
 
-Sound
-- You can now choose for each audio output how far one press on plus or minus moves the volume: Settings › Sound › "Volume per button press". TVs and AV receivers on HDMI offer 1 to 10 steps, headphones and other outputs 1 to 5.
-- On AV receivers with very fine steps, one press set to "5 steps" acts like five single presses. Keep holding to continue step by step.
-- The setting also applies to the phone remote and while the remote controls another HDMI device. If you change nothing, everything works as before.
+Home screen
+- If you press HOME while the profile picker is open, the picker now stays. Until now the box took the home screen for crashed, closed it after 4 seconds and showed the recovery screen, even if you were already in another app.
+- If the home screen or the picker really stops responding, the recovery screen still appears.
+
+Phone remote
+- The remote needs far less processing power when many devices on the home network look for each other. The address streamybox.local stays the same.
 
 System
 - This update arrives as a system update through Settings › System › Software update. The box restarts into recovery once; apps, profiles and settings are kept.
