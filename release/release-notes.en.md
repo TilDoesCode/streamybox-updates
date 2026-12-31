@@ -1,11 +1,18 @@
-# New in Streamybox 1.7.7
+# New in Streamybox 1.7.8
 
-Home screen
-- If you press HOME while the profile picker is open, the picker now stays. Until now the box took the home screen for crashed, closed it after 4 seconds and showed the recovery screen, even if you were already in another app.
-- If the home screen or the picker really stops responding, the recovery screen still appears.
+Controllers
+- When you turn the box off, it also disconnects the Bluetooth controllers. They switch off instead of using up their battery. You can turn this off under Settings › Controllers.
+- Bluetooth LE controllers such as the Xbox Elite 2 report their input much more often, so games react faster.
+- Xbox controllers can now vibrate over Bluetooth, too.
 
-Phone remote
-- The remote needs far less processing power when many devices on the home network look for each other. The address streamybox.local stays the same.
+Game streaming
+- When you open GameArr, Moonlight or Steam Link, the box switches the TV to its game mode, if the TV supports it. When you leave the app, it switches back.
+- Sound in games arrives about 60 ms earlier.
+- At 60 Hz the picture appears a few milliseconds earlier, and the box keeps enough processing power ready while you play. If it gets too warm, it holds back.
+- Small background tasks no longer interrupt the game.
+
+Fixed
+- After the interface restarted, no profile could be chosen until the box was restarted. This is fixed.
 
 System
 - This update arrives as a system update through Settings › System › Software update. The box restarts into recovery once; apps, profiles and settings are kept.

@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
   "device": "rk3576_rock_4d",
-  "version": "1.7.7",
-  "versionCode": 10043,
+  "version": "1.7.8",
+  "versionCode": 10044,
   "notes": {
-    "de": "# Neu in Streamybox 1.7.7\n\nStartseite\n- Drückst du HOME, während die Profilauswahl offen ist, bleibt die Auswahl jetzt stehen. Bisher hielt die Box die Startseite dann für abgestürzt, beendete sie nach 4 Sekunden und zeigte die Rettungsseite, auch wenn du schon in einer anderen App warst.\n- Reagiert die Startseite oder die Profilauswahl wirklich nicht mehr, kommt die Rettungsseite weiterhin.\n\nHandy-Fernbedienung\n- Die Fernbedienung braucht viel weniger Rechenleistung, wenn viele Geräte im Heimnetz einander suchen. Die Adresse streamybox.local bleibt gleich.\n\nSystem\n- Dieses Update kommt als Systemupdate über Einstellungen › System › Softwareupdate. Die Box startet einmal in die Wiederherstellung; Apps, Profile und Einstellungen bleiben erhalten.\n- Bleibt der Bildschirm nach dem Neustart für das Systemupdate länger als 10 Minuten schwarz, ziehe den Netzstecker für 10 Sekunden und stecke ihn wieder ein – die Installation läuft dann weiter.\n",
-    "en": "# New in Streamybox 1.7.7\n\nHome screen\n- If you press HOME while the profile picker is open, the picker now stays. Until now the box took the home screen for crashed, closed it after 4 seconds and showed the recovery screen, even if you were already in another app.\n- If the home screen or the picker really stops responding, the recovery screen still appears.\n\nPhone remote\n- The remote needs far less processing power when many devices on the home network look for each other. The address streamybox.local stays the same.\n\nSystem\n- This update arrives as a system update through Settings › System › Software update. The box restarts into recovery once; apps, profiles and settings are kept.\n- If the screen stays black for more than 10 minutes after the restart for the system update, unplug the power for 10 seconds and plug it back in – the installation then continues.\n"
+    "de": "# Neu in Streamybox 1.7.8\n\nController\n- Schaltest du die Box aus, trennt sie auch die Verbindung zu den Bluetooth-Controllern. Sie gehen dann aus, statt weiter Akku zu verbrauchen. Ausschalten kannst du das unter Einstellungen › Controller.\n- Bluetooth-Controller mit LE, zum Beispiel der Xbox Elite 2, melden ihre Eingaben viel häufiger. Spiele reagieren dadurch schneller.\n- Xbox-Controller können jetzt auch über Bluetooth vibrieren.\n\nSpiele streamen\n- Öffnest du GameArr, Moonlight oder Steam Link, schaltet die Box den Fernseher in seinen Spielmodus, wenn er das unterstützt. Verlässt du die App, schaltet sie ihn wieder zurück.\n- Der Ton kommt in Spielen rund 60 ms früher.\n- Das Bild erscheint bei 60 Hz einige Millisekunden früher, und die Box hält beim Spielen genug Rechenleistung bereit. Wird sie zu warm, nimmt sie sich zurück.\n- Kleine Hintergrundaufgaben unterbrechen das Spiel nicht mehr.\n\nBehoben\n- Startete die Oberfläche neu, ließ sich danach kein Profil mehr wählen, bis die Box neu gestartet wurde. Das ist behoben.\n\nSystem\n- Dieses Update kommt als Systemupdate über Einstellungen › System › Softwareupdate. Die Box startet einmal in die Wiederherstellung; Apps, Profile und Einstellungen bleiben erhalten.\n- Bleibt der Bildschirm nach dem Neustart für das Systemupdate länger als 10 Minuten schwarz, ziehe den Netzstecker für 10 Sekunden und stecke ihn wieder ein – die Installation läuft dann weiter.\n",
+    "en": "# New in Streamybox 1.7.8\n\nControllers\n- When you turn the box off, it also disconnects the Bluetooth controllers. They switch off instead of using up their battery. You can turn this off under Settings › Controllers.\n- Bluetooth LE controllers such as the Xbox Elite 2 report their input much more often, so games react faster.\n- Xbox controllers can now vibrate over Bluetooth, too.\n\nGame streaming\n- When you open GameArr, Moonlight or Steam Link, the box switches the TV to its game mode, if the TV supports it. When you leave the app, it switches back.\n- Sound in games arrives about 60 ms earlier.\n- At 60 Hz the picture appears a few milliseconds earlier, and the box keeps enough processing power ready while you play. If it gets too warm, it holds back.\n- Small background tasks no longer interrupt the game.\n\nFixed\n- After the interface restarted, no profile could be chosen until the box was restarted. This is fixed.\n\nSystem\n- This update arrives as a system update through Settings › System › Software update. The box restarts into recovery once; apps, profiles and settings are kept.\n- If the screen stays black for more than 10 minutes after the restart for the system update, unplug the power for 10 seconds and plug it back in – the installation then continues.\n"
   },
   "apps": [
     {
       "package": "dev.streamybox.launcher.debug",
-      "size": 2977612
+      "size": 2977700
     },
     {
       "package": "dev.streamybox.settings",
-      "size": 5086129
+      "size": 5142869
     },
     {
       "package": "dev.streamybox.keyboard",
-      "size": 2761509
+      "size": 2761601
     },
     {
       "package": "dev.streamybox.profiles",
-      "size": 2864161
+      "size": 2864253
     },
     {
       "package": "dev.streamybox.remote",
@@ -30,27 +30,27 @@
     },
     {
       "package": "dev.streamybox.store",
-      "size": 11384615
+      "size": 11384647
     },
     {
       "package": "dev.streamybox.diag",
-      "size": 17796453
+      "size": 17796481
     }
   ],
   "os": {
     "schemaVersion": 1,
     "device": "rk3576_rock_4d",
-    "version": "1.7.7",
-    "versionCode": 10043,
+    "version": "1.7.8",
+    "versionCode": 10044,
     "minVersionCode": 10015,
     "installable": true,
     "notes": {
-      "de": "# Neu in Streamybox 1.7.7\n\nStartseite\n- Drückst du HOME, während die Profilauswahl offen ist, bleibt die Auswahl jetzt stehen. Bisher hielt die Box die Startseite dann für abgestürzt, beendete sie nach 4 Sekunden und zeigte die Rettungsseite, auch wenn du schon in einer anderen App warst.\n- Reagiert die Startseite oder die Profilauswahl wirklich nicht mehr, kommt die Rettungsseite weiterhin.\n\nHandy-Fernbedienung\n- Die Fernbedienung braucht viel weniger Rechenleistung, wenn viele Geräte im Heimnetz einander suchen. Die Adresse streamybox.local bleibt gleich.\n\nSystem\n- Dieses Update kommt als Systemupdate über Einstellungen › System › Softwareupdate. Die Box startet einmal in die Wiederherstellung; Apps, Profile und Einstellungen bleiben erhalten.\n- Bleibt der Bildschirm nach dem Neustart für das Systemupdate länger als 10 Minuten schwarz, ziehe den Netzstecker für 10 Sekunden und stecke ihn wieder ein – die Installation läuft dann weiter.\n",
-      "en": "# New in Streamybox 1.7.7\n\nHome screen\n- If you press HOME while the profile picker is open, the picker now stays. Until now the box took the home screen for crashed, closed it after 4 seconds and showed the recovery screen, even if you were already in another app.\n- If the home screen or the picker really stops responding, the recovery screen still appears.\n\nPhone remote\n- The remote needs far less processing power when many devices on the home network look for each other. The address streamybox.local stays the same.\n\nSystem\n- This update arrives as a system update through Settings › System › Software update. The box restarts into recovery once; apps, profiles and settings are kept.\n- If the screen stays black for more than 10 minutes after the restart for the system update, unplug the power for 10 seconds and plug it back in – the installation then continues.\n"
+      "de": "# Neu in Streamybox 1.7.8\n\nController\n- Schaltest du die Box aus, trennt sie auch die Verbindung zu den Bluetooth-Controllern. Sie gehen dann aus, statt weiter Akku zu verbrauchen. Ausschalten kannst du das unter Einstellungen › Controller.\n- Bluetooth-Controller mit LE, zum Beispiel der Xbox Elite 2, melden ihre Eingaben viel häufiger. Spiele reagieren dadurch schneller.\n- Xbox-Controller können jetzt auch über Bluetooth vibrieren.\n\nSpiele streamen\n- Öffnest du GameArr, Moonlight oder Steam Link, schaltet die Box den Fernseher in seinen Spielmodus, wenn er das unterstützt. Verlässt du die App, schaltet sie ihn wieder zurück.\n- Der Ton kommt in Spielen rund 60 ms früher.\n- Das Bild erscheint bei 60 Hz einige Millisekunden früher, und die Box hält beim Spielen genug Rechenleistung bereit. Wird sie zu warm, nimmt sie sich zurück.\n- Kleine Hintergrundaufgaben unterbrechen das Spiel nicht mehr.\n\nBehoben\n- Startete die Oberfläche neu, ließ sich danach kein Profil mehr wählen, bis die Box neu gestartet wurde. Das ist behoben.\n\nSystem\n- Dieses Update kommt als Systemupdate über Einstellungen › System › Softwareupdate. Die Box startet einmal in die Wiederherstellung; Apps, Profile und Einstellungen bleiben erhalten.\n- Bleibt der Bildschirm nach dem Neustart für das Systemupdate länger als 10 Minuten schwarz, ziehe den Netzstecker für 10 Sekunden und stecke ihn wieder ein – die Installation läuft dann weiter.\n",
+      "en": "# New in Streamybox 1.7.8\n\nControllers\n- When you turn the box off, it also disconnects the Bluetooth controllers. They switch off instead of using up their battery. You can turn this off under Settings › Controllers.\n- Bluetooth LE controllers such as the Xbox Elite 2 report their input much more often, so games react faster.\n- Xbox controllers can now vibrate over Bluetooth, too.\n\nGame streaming\n- When you open GameArr, Moonlight or Steam Link, the box switches the TV to its game mode, if the TV supports it. When you leave the app, it switches back.\n- Sound in games arrives about 60 ms earlier.\n- At 60 Hz the picture appears a few milliseconds earlier, and the box keeps enough processing power ready while you play. If it gets too warm, it holds back.\n- Small background tasks no longer interrupt the game.\n\nFixed\n- After the interface restarted, no profile could be chosen until the box was restarted. This is fixed.\n\nSystem\n- This update arrives as a system update through Settings › System › Software update. The box restarts into recovery once; apps, profiles and settings are kept.\n- If the screen stays black for more than 10 minutes after the restart for the system update, unplug the power for 10 seconds and plug it back in – the installation then continues.\n"
     },
     "signingCertificateSha256": "2dfe159bd685d04627baa487c47091d6b7f96e4ef5bf8b1371ba7a07003712ba",
-    "url": "https://github.com/tildoescode/streamybox-updates/releases/download/os-1.7.7/streamybox-os-1.7.7-rock4d-ota.zip",
-    "size": 1243364067,
-    "sha256": "015573588ad1953daa919f7bf67563e74ded93eb12c49b329ace2f2d60bd7ddd"
+    "url": "https://github.com/tildoescode/streamybox-updates/releases/download/os-1.7.8/streamybox-os-1.7.8-rock4d-ota.zip",
+    "size": 1243478299,
+    "sha256": "c25746f8ee36164b3323342dd062e74469eff7b4881ea3668a85a3faa3a14fb9"
   }
 }

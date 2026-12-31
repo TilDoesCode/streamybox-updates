@@ -1,11 +1,18 @@
-# Neu in Streamybox 1.7.7
+# Neu in Streamybox 1.7.8
 
-Startseite
-- Drückst du HOME, während die Profilauswahl offen ist, bleibt die Auswahl jetzt stehen. Bisher hielt die Box die Startseite dann für abgestürzt, beendete sie nach 4 Sekunden und zeigte die Rettungsseite, auch wenn du schon in einer anderen App warst.
-- Reagiert die Startseite oder die Profilauswahl wirklich nicht mehr, kommt die Rettungsseite weiterhin.
+Controller
+- Schaltest du die Box aus, trennt sie auch die Verbindung zu den Bluetooth-Controllern. Sie gehen dann aus, statt weiter Akku zu verbrauchen. Ausschalten kannst du das unter Einstellungen › Controller.
+- Bluetooth-Controller mit LE, zum Beispiel der Xbox Elite 2, melden ihre Eingaben viel häufiger. Spiele reagieren dadurch schneller.
+- Xbox-Controller können jetzt auch über Bluetooth vibrieren.
 
-Handy-Fernbedienung
-- Die Fernbedienung braucht viel weniger Rechenleistung, wenn viele Geräte im Heimnetz einander suchen. Die Adresse streamybox.local bleibt gleich.
+Spiele streamen
+- Öffnest du GameArr, Moonlight oder Steam Link, schaltet die Box den Fernseher in seinen Spielmodus, wenn er das unterstützt. Verlässt du die App, schaltet sie ihn wieder zurück.
+- Der Ton kommt in Spielen rund 60 ms früher.
+- Das Bild erscheint bei 60 Hz einige Millisekunden früher, und die Box hält beim Spielen genug Rechenleistung bereit. Wird sie zu warm, nimmt sie sich zurück.
+- Kleine Hintergrundaufgaben unterbrechen das Spiel nicht mehr.
+
+Behoben
+- Startete die Oberfläche neu, ließ sich danach kein Profil mehr wählen, bis die Box neu gestartet wurde. Das ist behoben.
 
 System
 - Dieses Update kommt als Systemupdate über Einstellungen › System › Softwareupdate. Die Box startet einmal in die Wiederherstellung; Apps, Profile und Einstellungen bleiben erhalten.
